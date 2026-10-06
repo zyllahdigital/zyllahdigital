@@ -48,6 +48,9 @@
 !llms.txt
 !favicon.ico
 !favicon.png
+!favicon.svg
+!favicon-*.png
+!apple-touch-icon.png
 !site.webmanifest
 
 # ── 5. ESTÁTICOS (nenhum hoje; liberados para quando existirem) ───────
